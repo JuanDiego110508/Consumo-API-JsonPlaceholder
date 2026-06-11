@@ -1,0 +1,25 @@
+<div class="user-card">
+
+    <div class="card-header">
+        <div class="avatar">
+            {{ user.name.charAt(0) }}
+        </div>
+
+        <div>
+            <h3>{{ user.name }}</h3>
+            <span>@{{ user.username }}</span>
+        </div>
+    </div>
+
+    <div class="card-body">
+        <p>
+            📧 {{ user.email }}
+        </p>
+        <p>
+            📞 {{ user.phone }}
+        </p>
+        <p>
+            🌐 {{ user.website }}
+        </p>
+    </div>
+</div>
